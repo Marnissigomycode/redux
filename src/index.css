@@ -1,0 +1,22 @@
+:root{
+  --bg: #f5f7fb;
+  --card: #fff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI, Roboto, Arial, sans-serif;background:var(--bg);margin:0;padding:24px}
+.app{max-width:720px;margin:0 auto;background:var(--card);padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+h1{margin:0 0 16px}
+.add-task{display:flex;gap:8px;margin-bottom:12px}
+.add-task input{flex:1;padding:8px;border:1px solid #ddd;border-radius:4px}
+.add-task button{padding:8px 12px;background:var(--accent);color:#fff;border:none;border-radius:4px}
+.filters{display:flex;gap:8px;margin-bottom:12px}
+.filters button{padding:6px 10px;border-radius:4px;border:1px solid #ddd;background:#fff}
+.filters button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.task{display:flex;align-items:center;gap:8px;padding:8px;border-bottom:1px solid #f0f0f0}
+.task .desc{flex:1}
+.task.done .desc{text-decoration:line-through;color:var(--muted)}
+.task input[type="checkbox"]{width:18px;height:18px}
+.task button{padding:6px 8px;border:1px solid #ddd;background:#fff;border-radius:4px}
+.empty{color:var(--muted)}
